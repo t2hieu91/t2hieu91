@@ -71,8 +71,18 @@ Keeping up with emerging technologies, strengthening my engineering fundamentals
       <sub>Issued: Nov 2026</sub><br />
       <a href="https://oaiacademy.credential.net/cdb44cd9-b327-41a2-a8e9-d0846e299fe1#acc.f3Xwb42C">Verify credential</a>
     </td>
+    <td align="center" width="220">
+      <a href="https://oaiacademy.credential.net/b69f7564-617c-4360-8f1f-d8b4743fb8f7#acc.MdW31J4p"><img src="certifications\agents-and-workflows.png" width="130" alt="Agents And Workflows" /></a><br />
+      <b>Agents And Workflows</b><br />
+      <sub>Issued: Dec 2026</sub><br />
+      <a href="https://oaiacademy.credential.net/b69f7564-617c-4360-8f1f-d8b4743fb8f7#acc.MdW31J4p">Verify credential</a>
+    </td>
   </tr>
 </table>
+
+
+#### [OpenAI - Apply AI at Work Pathway Completion Certificate](https://oaiacademy.credential.net/46f1aa60-60a9-420a-a2aa-b504a8bfa035#acc.OZFqfL1l)
+
 
 ## Selected Projects
 
